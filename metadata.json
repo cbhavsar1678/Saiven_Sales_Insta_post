@@ -1,0 +1,6 @@
+{
+  "name": "Saiven Realty — Instagram Editorial Studio",
+  "description": "Minimalist 1080 × 1350 (4:5) Instagram feed post and carousel design studio for luxury 3 BHK resale residences at Siddhraj Zoey, Randesan, Gandhinagar.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
